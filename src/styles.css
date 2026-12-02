@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fcbbe4;
+  background-image: radial-gradient(#ff178b 2px, transparent 2px);
+  background-size: 24px 24px;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.movieInfo {
+  margin-bottom: 20px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: large;
+  text-align: center;
+  background-color: #aef2ff;
+  padding: 10px;
+  margin: 30px auto;
+  color: #1a1038;
+  border: 10px solid #1a1038;
+  border-style: solid;
+  border-radius: 25px;
+  box-shadow: 8px 10px 0px 0px #00d4ff;
+}
+
+.Mwatched{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: medium;
+  background: rgba(254, 98, 217, 0.3);
+  padding: 5px;
+  margin: 30px;
+  color: #1a1038;
+  border: 5px solid #d4059d;
+  border-style: dashed;
+  border-radius: 30px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 30%;
+  margin: 10px;
+  background-color: #fffd9b;
+  border: 2px solid #1a1038;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+select{
+  background-color: #fffd9b;
+  border: 2px solid #1a1038;
+  border-radius: 8px;
+  padding: 6px;
+  font-family: inherit;
+}
+textarea{
+  background-color: #fffd9b;
+  border: 2px solid #1a1038;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-family: inherit;
+}
+
+button {
+  padding: 10px;
+  margin: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #fb27a6;
+  border: 2px solid #1a1038;
+  border-radius: 8px;
+  box-shadow: 8px 10px 0px 0px #f8a2d5;
+  font-family: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #aef2ff;
+  padding: 12px;
+  margin: 8px;
+  border-radius: 6px;
+  box-shadow: 8px 10px 0px 0px #00d4ff;
+  border: 5px solid #1a1038;
+  border-radius: 8px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+li span {
+  margin: 12px;
+}
+
+p{
+  background-color: #aef2ff;
+  padding: 30px;
+  border: 5px solid #1a1038;
+  border-radius: 50px;
+  font-size: large;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  box-shadow: 8px 10px 0px 0px #00d4ff;
+}
+
+header{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: large;
+  text-align: center;
+  background-color: #1a1038;
+  padding: 10px;
+  margin: 30px auto;
+  color: #ff45b8;
+  border: 10px solid #ffed6f;
+  border-style: dotted;
+  border-radius: 50px;
+}
+
+header:hover{
+  text-shadow: 0 0 10px #fb27a6, 0 0 10px #ff0199;
+  box-shadow: 0 0 20px #ffed6f, 0 0 20px #ffed6f;
+}
