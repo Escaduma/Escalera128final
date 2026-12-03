@@ -59,6 +59,7 @@ textarea{
   border-radius: 8px;
   margin-bottom: 20px;
   font-family: inherit;
+  padding: 10px;
 }
 
 button {
