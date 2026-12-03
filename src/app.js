@@ -20,13 +20,23 @@ async function loadItems() {
   list.innerHTML = "";
 
   for (const item of items) {
+    let rateNew="";
+    if (item.rating){
+      rateNew=`<span><strong>Rate:</strong> ${item.rating}</span>`;
+    }
+
+    let opinionNew="";
+    if (item.opinion){
+      opinionNew=`<span><strong>Opinion:</strong> ${item.opinion}</span>`;
+    }
+
     list.innerHTML += `
       <li>
         <span><strong>Title:</strong> ${item.title}</span>
         <span><strong>Year:</strong>${item.year_r}</span>
         <span><strong>Status:</strong> ${item.status_m}</span>
-        <span><strong>Rate:</strong> ${item.rating}</span><br>
-        <span><strong>Opinion:</strong> ${item.opinion}</span><br>
+        <span>${rateNew}</span>
+        <span>${opinionNew}</span>
         <div>
           <button onclick="editItem(${item.id})">Edit</button>
           <button onclick="deleteItem(${item.id})">Delete</button>

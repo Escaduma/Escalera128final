@@ -106,12 +106,16 @@ p{
 }
 
 header{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
   font-family: 'Courier New', Courier, monospace;
   font-size: large;
   text-align: center;
   background-color: #1a1038;
+  margin: 20px auto;
   padding: 10px;
-  margin: 30px auto;
   color: #ff45b8;
   border: 10px solid #ffed6f;
   border-style: dotted;
@@ -121,4 +125,11 @@ header{
 header:hover{
   text-shadow: 0 0 10px #fb27a6, 0 0 10px #ff0199;
   box-shadow: 0 0 20px #ffed6f, 0 0 20px #ffed6f;
+}
+img{
+  border-radius: 50%;
+  width: 20%;
+}
+header:hover img{
+   box-shadow: 0 0 20px #8bc3f4, 0 0 20px #8bc3f4;
 }
