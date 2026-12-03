@@ -95,7 +95,7 @@ li span {
   margin: 20px;
 }
 
-p{
+.description{
   background-color: #aef2ff;
   padding: 30px;
   border: 5px solid #1a1038;
@@ -132,4 +132,10 @@ img{
 }
 header:hover img{
    box-shadow: 0 0 20px #8bc3f4, 0 0 20px #8bc3f4;
+}
+footer{
+    text-align: center;
+    font-size: small;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #1a1038;
 }
