@@ -1,4 +1,19 @@
 # More information
+========================================================================================================================================================================================
+**Netlify URL:** https://escalera128final.netlify.app
+
+**Application Name:** Cotton Candy Cinema
+
+**Description:** The app was designed so you can save the movies or TV shows you've watched or want to watch. All you have to do is enter the title and the year the movie was released, and you can also enter the rating you gave it (from one to five stars) and add your thoughts. All of this will be displayed at the bottom, You can edit or delete this information, but keep in mind that if you don’t select a rating or write a review, they won’t be displayed. The app also alerts you if you haven’t entered the title, year, or whether you’ve watched it or not.
+In short, the app was designed to help you keep track of movies.
+
+**Additional Database Field:** In the database, add 4 new data entries: one for the year, one for the status, one for the rating, and one for the opinion.
+
+**Features:** In the app, users can enter movie data and edit the information; however, the changes aren't made automatically—instead, they're made in the same form where you originally entered the data. This prevents the tedious task of having to re-enter all the information and allows you to keep the information handy so you know what to edit. You can also delete the information.
+
+**Known Issues:** The project works well overall; it’s just that some things don’t work as well on mobile devices. I had to research how to make it possible to edit the data right in the form where the information was entered, and I also did some research on how to hide empty fields. I think that was the most complicated part of the project, since some things didn’t work while others worked very well.
+
+========================================================================================================================================================================================
 
 
 
