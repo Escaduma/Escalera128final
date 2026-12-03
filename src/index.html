@@ -11,7 +11,7 @@
     <h1>Cotton Candy Cinema</h1>
   </header>
 
-  <p>Cotton Candy Cinema is your sweet little movie diary. Add any movie or series by its title and release year, mark it as "Want to Watch" or "Watched," and for the ones you've seen, give them a star rating and leave your own review. It's the perfect place to keep track of what's next on your list and remember how each story made you feel.</p>
+  <p>Cotton Candy Cinema is your little movie diary. Add any movie or series by its title and release year, mark it as "Want to Watch" or "Watched," and for the ones you've seen, give them a star rating and leave your own review. It's the perfect place to keep track of what's next on your list and remember how each story made you feel.</p>
 
   <div class="movieInfo">
     <label for="Mtitle">Title:</label>
@@ -24,7 +24,7 @@
     <label for="status">Status:</label>
     <select name="status" id="status">
       <option value=""></option>
-      <option value="want">Want to Watch</option>
+      <option value="want to watch">Want to Watch</option>
       <option value="watched">Watched</option>
     </select><br>
 
@@ -32,7 +32,7 @@
       <h4>If you already watched the movie leave your toughts:</h4>
       <label for="rate">Rate it:</label>
       <select name="rate" id="rate">
-        <option value=""></option>
+        <option value="0"></option>
         <option value="5">⭐⭐⭐⭐⭐</option>
         <option value="4">⭐⭐⭐⭐</option>
         <option value="3">⭐⭐⭐</option>
@@ -44,7 +44,7 @@
       <textarea id="opinion" rows="6" cols="40" name="opinion" placeholder="Leave your opinion..."></textarea>
     </div>
     
-    <button onclick="addItem()">Save it for later</button>
+    <button onclick="addItem()" id="saveBtn">Add</button>
   </div>
 
   <ul id="item-list"></ul>

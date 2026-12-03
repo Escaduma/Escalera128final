@@ -79,9 +79,11 @@ ul {
 }
 
 li {
+  display: flex;
+  flex-wrap: wrap;
   background-color: #aef2ff;
   padding: 12px;
-  margin: 8px;
+  margin: 20px;
   border-radius: 6px;
   box-shadow: 8px 10px 0px 0px #00d4ff;
   border: 5px solid #1a1038;
@@ -90,7 +92,7 @@ li {
 }
 
 li span {
-  margin: 12px;
+  margin: 20px;
 }
 
 p{

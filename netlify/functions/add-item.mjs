@@ -8,7 +8,7 @@ const db = getDatabase();
 export default async function handler(req) {
   const data = await req.json();
 
-  await db.sql`INSERT INTO items (title) VALUES (${data.title})`;
+  await db.sql`INSERT INTO items (title, year_r, status_m, rating, opinion) VALUES (${data.title}, ${data.year_r}, ${data.status_m}, ${data.rating}, ${data.opinion})`;
 
   return Response.json({ message: "Item added" });
 }
