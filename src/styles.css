@@ -108,7 +108,7 @@ p{
 header{
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 30px;
   align-items: center;
   font-family: 'Courier New', Courier, monospace;
   font-size: large;
